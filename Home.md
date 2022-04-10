@@ -11,7 +11,7 @@ npm install <>: <br>
       * sequelize
       * sequelize-cli
 
-npm install <> --save-dev: <br>
+- npm install <> --save-dev: <br>
       * nodemon
 
 
