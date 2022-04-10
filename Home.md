@@ -7,11 +7,11 @@ npm install <>: <br>
       * cors
       * mysql2 <br>
  
-- Manage the database: <br>
-      * sequelize
-      * sequelize-cli
-
 - npm install <> --save-dev: <br>
       * nodemon
 
+- Manage the database: <br>
+      * sequelize
+      * sequelize-cli
+      * run sequelize init 
 
